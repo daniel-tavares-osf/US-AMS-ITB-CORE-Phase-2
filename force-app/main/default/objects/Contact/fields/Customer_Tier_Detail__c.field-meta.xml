@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Tier_Detail__c</fullName>
+    <label>Customer Tier Detail</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Tier 1</fullName>
+                <default>false</default>
+                <label>Tier 1</label>
+            </value>
+            <value>
+                <fullName>Tier 2</fullName>
+                <default>false</default>
+                <label>Tier 2</label>
+            </value>
+            <value>
+                <fullName>Tier 3</fullName>
+                <default>false</default>
+                <label>Tier 3</label>
+            </value>
+            <value>
+                <fullName>Prospect Multi</fullName>
+                <default>false</default>
+                <label>Prospect Multi</label>
+            </value>
+            <value>
+                <fullName>Prospect One</fullName>
+                <default>false</default>
+                <label>Prospect One</label>
+            </value>
+            <value>
+                <fullName>Prospect None</fullName>
+                <default>false</default>
+                <label>Prospect None</label>
+            </value>
+            <value>
+                <fullName>Lapsed Multi</fullName>
+                <default>false</default>
+                <label>Lapsed Multi</label>
+            </value>
+            <value>
+                <fullName>Lapsed One</fullName>
+                <default>false</default>
+                <label>Lapsed One</label>
+            </value>
+            <value>
+                <fullName>Lapsed None</fullName>
+                <default>false</default>
+                <label>Lapsed None</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
