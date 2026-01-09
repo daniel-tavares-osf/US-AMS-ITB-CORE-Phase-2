@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Type__c</fullName>
+    <label>Order Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Amazon Order</fullName>
+                <default>false</default>
+                <label>Amazon Order</label>
+            </value>
+            <value>
+                <fullName>Collectors Limited</fullName>
+                <default>false</default>
+                <label>Collectors Limited</label>
+            </value>
+            <value>
+                <fullName>Mail Orders (CST &amp; Ops)</fullName>
+                <default>false</default>
+                <label>Mail Orders (CST &amp; Ops)</label>
+            </value>
+            <value>
+                <fullName>Ebay Order</fullName>
+                <default>false</default>
+                <label>Ebay Order</label>
+            </value>
+            <value>
+                <fullName>CST Connex</fullName>
+                <default>false</default>
+                <label>CST Connex</label>
+            </value>
+            <value>
+                <fullName>Catalog</fullName>
+                <default>false</default>
+                <label>Catalog</label>
+            </value>
+            <value>
+                <fullName>D365</fullName>
+                <default>false</default>
+                <label>D365</label>
+            </value>
+            <value>
+                <fullName>Manual Entry into Ecometry Admin or CST</fullName>
+                <default>false</default>
+                <label>Manual Entry into Ecometry Admin or CST</label>
+            </value>
+            <value>
+                <fullName>Vault Order</fullName>
+                <default>false</default>
+                <label>Vault Order</label>
+            </value>
+            <value>
+                <fullName>GOVMINT Website</fullName>
+                <default>false</default>
+                <label>GOVMINT Website</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
