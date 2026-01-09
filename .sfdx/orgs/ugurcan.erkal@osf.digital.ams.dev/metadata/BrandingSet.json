@@ -1,0 +1,18 @@
+{
+  "status": 0,
+  "result": [
+    {
+      "createdById": "005QU00000RBzBtYAL",
+      "createdByName": "John Lessig",
+      "createdDate": "2026-01-06T19:57:37.000Z",
+      "fileName": "brandingSets/LEXTHEMINGAMSBranding.brandingSet",
+      "fullName": "LEXTHEMINGAMSBranding",
+      "id": "0LwOz000000Hg7hKAC",
+      "lastModifiedById": "005QU00000RBzBtYAL",
+      "lastModifiedByName": "John Lessig",
+      "lastModifiedDate": "2026-01-06T19:57:37.000Z",
+      "manageableState": "unmanaged",
+      "type": "BrandingSet"
+    }
+  ]
+}

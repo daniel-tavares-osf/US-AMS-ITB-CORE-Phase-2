@@ -1,0 +1,18 @@
+{
+  "status": 0,
+  "result": [
+    {
+      "createdById": "005QU00000RBzBtYAL",
+      "createdByName": "John Lessig",
+      "createdDate": "2026-01-06T19:57:37.000Z",
+      "fileName": "lightningExperienceThemes/AMSBranding.lightningExperienceTheme",
+      "fullName": "AMSBranding",
+      "id": "0S1Oz0000005KXZKA2",
+      "lastModifiedById": "005QU00000RBzBtYAL",
+      "lastModifiedByName": "John Lessig",
+      "lastModifiedDate": "2026-01-06T19:57:37.000Z",
+      "manageableState": "unmanaged",
+      "type": "LightningExperienceTheme"
+    }
+  ]
+}
