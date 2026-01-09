@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Task_Subtype__c</fullName>
+    <label>Task Subtype</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Task_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Outbound Call</fullName>
+                <default>false</default>
+                <label>Outbound Call</label>
+            </value>
+            <value>
+                <fullName>Inbound Call</fullName>
+                <default>false</default>
+                <label>Inbound Call</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>SMS</fullName>
+                <default>false</default>
+                <label>SMS</label>
+            </value>
+            <value>
+                <fullName>Inbound Service Call</fullName>
+                <default>false</default>
+                <label>Inbound Service Call</label>
+            </value>
+            <value>
+                <fullName>Outbound Service Call</fullName>
+                <default>false</default>
+                <label>Outbound Service Call</label>
+            </value>
+            <value>
+                <fullName>Case Management</fullName>
+                <default>false</default>
+                <label>Case Management</label>
+            </value>
+            <value>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+                <label>Account Update</label>
+            </value>
+            <value>
+                <fullName>Compliance / DNC</fullName>
+                <default>false</default>
+                <label>Compliance / DNC</label>
+            </value>
+            <value>
+                <fullName>Routing / Assignment</fullName>
+                <default>false</default>
+                <label>Routing / Assignment</label>
+            </value>
+            <value>
+                <fullName>Exception Handling</fullName>
+                <default>false</default>
+                <label>Exception Handling</label>
+            </value>
+            <value>
+                <fullName>Billing / Payment Issue</fullName>
+                <default>false</default>
+                <label>Billing / Payment Issue</label>
+            </value>
+            <value>
+                <fullName>Finance Follow-up</fullName>
+                <default>false</default>
+                <label>Finance Follow-up</label>
+            </value>
+            <value>
+                <fullName>Automated Email Send</fullName>
+                <default>false</default>
+                <label>Automated Email Send</label>
+            </value>
+            <value>
+                <fullName>Automated SMS Send</fullName>
+                <default>false</default>
+                <label>Automated SMS Send</label>
+            </value>
+            <value>
+                <fullName>Journey Activity</fullName>
+                <default>false</default>
+                <label>Journey Activity</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <valueName>Outbound Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <valueName>Inbound Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <valueName>Email</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <valueName>SMS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>Inbound Service Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>Outbound Service Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>Case Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>Account Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Administration</controllingFieldValue>
+            <valueName>Compliance / DNC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Administration</controllingFieldValue>
+            <valueName>Routing / Assignment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Administration</controllingFieldValue>
+            <valueName>Exception Handling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Billing / Payment Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Finance Follow-up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Automated Email Send</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Automated SMS Send</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Journey Activity</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>
